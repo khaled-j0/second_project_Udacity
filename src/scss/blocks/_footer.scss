@@ -1,0 +1,12 @@
+@use '../utils/variables' as v;
+
+.footer {
+  background-color: v.$dark-color;
+  padding: v.$spacing-lg;
+  text-align: center;
+
+  &__text {
+    color: #94a3b8;
+    font-size: 14px;
+  }
+}

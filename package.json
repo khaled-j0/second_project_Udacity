@@ -1,0 +1,12 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio homepage",
+  "scripts": {
+    "sass": "sass src/scss/main.scss dist/main.css",
+    "sass:watch": "sass src/scss/main.scss dist/main.css --watch"
+  },
+  "devDependencies": {
+    "sass": "^1.70.0"
+  }
+}

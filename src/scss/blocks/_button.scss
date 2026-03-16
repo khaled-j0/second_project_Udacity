@@ -1,0 +1,32 @@
+@use '../utils/variables' as v;
+
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: background-color 0.3s ease, color 0.3s ease;
+
+  &--primary {
+    background-color: v.$primary-color;
+    color: v.$white;
+
+    &:hover {
+      background-color: #2563eb;
+    }
+  }
+
+  &--outline {
+    background-color: transparent;
+    color: v.$primary-color;
+    border-color: v.$primary-color;
+
+    &:hover {
+      background-color: v.$primary-color;
+      color: v.$white;
+    }
+  }
+}

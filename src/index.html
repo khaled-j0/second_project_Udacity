@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Khaled Jabi | Web Developer</title>
+    <link rel="stylesheet" href="../dist/main.css" />
+  </head>
+  <body>
+    <header class="header" id="header">
+      <div class="header__inner">
+        <a href="#" class="header__logo">Khaled Jabi</a>
+
+        <nav aria-label="Main navigation" id="main-nav">
+          <ul class="header__nav-list">
+            <li><a href="#projects" class="header__nav-link">Projects</a></li>
+            <li><a href="#skills" class="header__nav-link">Skills</a></li>
+            <li><a href="#resume" class="header__nav-link">Resume</a></li>
+            <li><a href="#contact" class="header__nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <button
+          class="header__burger"
+          id="burger-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span class="header__burger-line"></span>
+          <span class="header__burger-line"></span>
+          <span class="header__burger-line"></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="Introduction">
+        <div class="hero__container">
+          <div class="hero__content">
+            <h1 class="hero__heading">
+              Khaled Jabi's Web Development Portfolio
+            </h1>
+            <p class="hero__text">
+              Hi! I'm a web developer who loves building clean, responsive, and
+              accessible websites. Welcome to my portfolio.
+            </p>
+            <div class="hero__buttons">
+              <a href="#projects" class="btn btn--primary">View My Work</a>
+              <a href="#contact" class="btn btn--outline">Contact Me</a>
+            </div>
+          </div>
+
+          <div class="hero__image-side">
+            <img
+              src="./img/khaled_jabi.jpg"
+              alt="Khaled Jabi profile photo"
+              class="hero__image"
+              width="280"
+              height="280"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="projects"
+        id="projects"
+        aria-labelledby="projects-heading"
+      >
+        <div class="projects__container">
+          <h2 class="projects__heading" id="projects-heading">
+            Latest Projects
+          </h2>
+
+          <div class="projects__grid">
+
+            <a href="#" class="card">
+              <img
+                src="./img/Screenshot 2026-03-15 204041.png"
+                alt="Screenshot of CRUD Operation Website built with Node.js and MongoDB"
+                class="card__image"
+                width="400"
+                height="180"
+              />
+              <div class="card__body">
+                <h3 class="card__title">CRUD Operation Website</h3>
+                <p class="card__description">
+                  A simple CRUD operation website built with Node.js and
+                  Express, allowing users to create, read, update, and delete
+                  records in a MongoDB database.
+                </p>
+              </div>
+            </a>
+
+            <a href="#" class="card">
+              <img
+                src="./img/Screenshot 2026-03-15 203554.png"
+                alt="Screenshot of Association Animal Adoption website showing available animals"
+                class="card__image"
+                width="400"
+                height="180"
+              />
+              <div class="card__body">
+                <h3 class="card__title">Assosiation Animal Adoption</h3>
+                <p class="card__description">
+                  A web page to help an animal adoption association to display
+                  the animals available for adoption, with a clean and
+                  responsive design.
+                </p>
+              </div>
+            </a>
+
+            <a href="#" class="card">
+              <img
+                src="./img/Screenshot 2026-03-15 204255.png"
+                alt="Screenshot of Weather App showing forecast for a city"
+                class="card__image"
+                width="400"
+                height="180"
+              />
+              <div class="card__body">
+                <h3 class="card__title">Weather App</h3>
+                <p class="card__description">
+                  Fetches live weather data from an API and displays current
+                  conditions and a 5-day forecast for any city.
+                </p>
+              </div>
+            </a>
+
+          </div>
+
+          <div class="projects__footer">
+            <a href="projects.html" class="btn btn--primary">View All Projects</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p class="footer__text">&copy; Khaled Jabi 2026. All rights reserved.</p>
+    </footer>
+
+    <script>
+      // Shrink navbar on scroll
+      const header = document.getElementById('header');
+      window.addEventListener('scroll', function () {
+        if (window.scrollY > 60) {
+          header.classList.add('header--scrolled');
+        } else {
+          header.classList.remove('header--scrolled');
+        }
+      });
+
+      // Burger menu toggle
+      const burgerBtn = document.getElementById('burger-btn');
+      const mainNav = document.getElementById('main-nav');
+
+      burgerBtn.addEventListener('click', function () {
+        const isOpen = burgerBtn.getAttribute('aria-expanded') === 'true';
+        burgerBtn.setAttribute('aria-expanded', String(!isOpen));
+        burgerBtn.classList.toggle('header__burger--open');
+        mainNav.classList.toggle('header__nav--open');
+      });
+
+      // Close menu when a nav link is clicked
+      mainNav.querySelectorAll('.header__nav-link').forEach(function (link) {
+        link.addEventListener('click', function () {
+          burgerBtn.setAttribute('aria-expanded', 'false');
+          burgerBtn.classList.remove('header__burger--open');
+          mainNav.classList.remove('header__nav--open');
+        });
+      });
+    </script>
+  </body>
+</html>

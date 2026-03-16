@@ -1,0 +1,18 @@
+@use 'variables' as v;
+
+// Media query mixin
+@mixin mobile {
+  @media (max-width: 768px) {
+    @content;
+  }
+}
+
+// Flex center mixin
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+//this code is for the mixins of the project to use in the scss files.

@@ -1,0 +1,28 @@
+@use '../utils/variables' as v;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: v.$font-base;
+  font-size: v.$font-size-base;
+  color: v.$text-color;
+  background-color: v.$white;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
